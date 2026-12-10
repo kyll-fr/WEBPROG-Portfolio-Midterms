@@ -1,76 +1,70 @@
-import { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Gallery.css";
 
-export default function Gallery() {
-  const [selected, setSelected] = useState(null);
-
+export default function Gallery({ darkMode, setDarkMode }) {
   const images = [
     {
       id: 1,
-      src: "/pangit.jpg",
-      description: "My siblings, whom I'm proud of."
+      src: "/1.png"
     },
     {
       id: 2,
-      src: "/toru.jpg",
-      description: "My family's 2nd dog, Toru."
+      src: "/2.png"
     },
     {
       id: 3,
-      src: "/fam.jpg",
-      description: "My family, whom I love."
+      src: "/3.png"
     },
     {
       id: 4,
-      src: "/goats.jpg",
-      description: "My Zen and Jayciel, whom I cherish the most."
+      src: "/4.png"
     },
     {
       id: 5,
-      src: "/star.jpg",
-      description: "My friends, whom I all adore and admire."
+      src: "/5.png"
     },
     {
       id: 6,
-      src: "/bros.jpg",
-      description: "My friends, whom I'm thankful for."
+      src: "/6.png"
     }
   ];
 
   return (
-    <div className="gallery-page">
+    <div className={`gallery-page ${darkMode ? "dark" : "light"}`}>
 
-      <div className="navbar">
-        <img src="/deregene.png" className="nav-image1"/>
-
-        <Link to="/">Home</Link>
+     <div className="navbar">
+      <img src="/deregene.png" className="nav-image1" alt="" />
+      
+      <Link to="/">Home</Link>
+      
+      <button className="theme-toggle" onClick={() => setDarkMode(!darkMode)}>
+        {darkMode ? "Light Mode" : "Dark Mode"}
+        </button>
+        
         <Link to="/projects">Projects</Link>
-
-        <img src="/khuu.png" className="nav-image2"/>
-      </div>
+        
+        <img src="/khuu.png" className="nav-image2" alt="" />
+        </div>
 
       <h1 className="gallery-title">Gallery</h1>
-      <p className="gallery-subtitle">There's that star in the northern sky that doesn't move, right? Well, there's a massive hole under that star!</p>
-    
+
+      <p className="gallery-subtitle">
+        There's that star in the northern sky that doesn't move,
+        right? Well, there's a massive hole under that star!
+      </p>
 
       <div className="gallery-grid">
         {images.map((image) => (
-          <div key={image.id} className="gallery-card" onClick={() => setSelected(
-            selected === image.id ? null : image.id
-          )
-        }>
-
-          <img src={image.src} className="gallery-image"/>
-
-            {selected === image.id && (
-              <div className="gallery-description">
-                {image.description}
-              </div>
-            )}
+          <div key={image.id} className="gallery-card">
+            <img
+              src={image.src}
+              alt=""
+              className="gallery-image"
+            />
           </div>
         ))}
       </div>
+
     </div>
   );
 }

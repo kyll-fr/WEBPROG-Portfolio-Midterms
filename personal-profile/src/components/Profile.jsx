@@ -86,26 +86,20 @@ export default function Profile({ darkMode, setDarkMode }) {
 
             <p>
               Hello!! My name is Kyle Cydney B. Ferrer, a 19 year old student who is on her 2nd year of studying BSIT in Asia Pacific College.
-              You can contact me through <b>kbferrer@student.apc.edu.ph</b>, <b>ferrer.kylecydney@gmail.com</b>, or through <a href="https://www.linkedin.com/in/kyle-cydney-b-ferrer-541435378/" target="_blank" rel="noopener noreferrer" style={{ color: '#CB7A77', textDecoration: 'underline' }}>LinkedIn</a> for inquiries regarding my projects.
+              You can contact me through <b style={{ color: '#CB7A77' }}>kbferrer@student.apc.edu.ph</b>, <b style={{ color: '#CB7A77' }}>ferrer.kylecydney@gmail.com</b>, or through <a href="https://www.linkedin.com/in/kyle-cydney-b-ferrer-541435378/" target="_blank" rel="noopener noreferrer" style={{ color: '#CB7A77', textDecoration: 'underline' }}>LinkedIn</a> for inquiries regarding my projects.
             </p>
 
             <h2>Soft Skills</h2>
 
-            <ul>
-              <li>Willingness to Learn</li>
-              <li>Adaptability</li>
-              <li>Empathy</li>
-              <li>Creativity</li>
-            </ul>
+              <p>- Willingness to Learn</p>
+              <p>- Adaptability</p>
+              <p>- Empathy</p>
+              <p>- Creativity</p>
 
             <h2>Interests & Hobbies</h2>
 
             <p>
-            </p>
-
-            <p>
-              By combining my interests and working on
-              academics, I was able to have fun!
+              I like drawing, reading, and playing video games. My favorite book is The Little Prince by Antoine de Saint-Exupery and anything that concerns history fascinates me!!
             </p>
 
             <p>
@@ -121,7 +115,6 @@ export default function Profile({ darkMode, setDarkMode }) {
             <span>#personal blog</span>
             <span>#thnx for visiting</span>
           </div>
-
         </div>
 
       </div>
