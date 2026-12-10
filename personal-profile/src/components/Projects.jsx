@@ -1,7 +1,7 @@
 import "./Projects.css";
 import { Link } from "react-router-dom";
 
-export default function Projects() {
+export default function Projects({ darkMode, setDarkMode }) {
   const projects = [
     {
       name: "Memorialis: Note Taking Website",
@@ -17,29 +17,48 @@ export default function Projects() {
     },
     {
       name: "ForHire: A Job Application for Minorities",
-      description: "For DASTRUC An application that lets the marginalized people find jobs with no discrimination."
+      description: "For DASTRUC. An application that lets marginalized people find jobs with no discrimination."
     },
     {
-        name: "Christmas Parol",
-        description: "For COMPORG. A simple Christmas parol using an Arduino Uno, a breadboard, and LEDS."
+      name: "Christmas Parol",
+      description: "For COMPORG. A simple Christmas parol using an Arduino Uno, a breadboard, and LEDs."
     }
   ];
 
   return (
-    <div className="projects-page">
+    <div className={`projects-page ${darkMode ? "dark" : "light"}`}>
 
       <div className="navbar">
-        <img src="/deregene.png" className="nav-image1"/>
+        <img
+          src="/deregene.png"
+          alt=""
+          className="nav-image1"
+        />
 
         <Link to="/">Home</Link>
         <Link to="/Gallery">Gallery</Link>
         <Link to="/Feedback">Feedback</Link>
 
-        <img src="/khuu.png" alt="proj-pic2" className="nav-image2"/>
+        <button
+          className="theme-toggle"
+          onClick={() => setDarkMode(!darkMode)}
+        >
+          {darkMode ? "Light Mode" : "Dark Mode"}
+        </button>
+
+        <img
+          src="/khuu.png"
+          alt="proj-pic2"
+          className="nav-image2"
+        />
       </div>
 
       <h1 className="projects-title">Projects</h1>
-      <p className="projects-subtitle">I wish... that I also had the powers of the Qam. Either that, or that I could be a little better at archery...</p>
+
+      <p className="projects-subtitle">
+        I wish... that I also had the powers of the Qam.
+        Either that, or that I could be a little better at archery...
+      </p>
 
       <div className="projects-grid">
         {projects.map((project, index) => (

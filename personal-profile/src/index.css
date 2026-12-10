@@ -126,3 +126,18 @@ body,
 body {
   background: #111;
 }
+
+body {
+  margin: 0;
+  transition: all 0.3s ease;
+}
+
+body.light-theme {
+  background: white;
+  color: black;
+}
+
+body.dark-theme {
+  background: #1a1a1a;
+  color: white;
+}
