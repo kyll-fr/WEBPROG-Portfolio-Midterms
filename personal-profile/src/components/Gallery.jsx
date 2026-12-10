@@ -46,7 +46,6 @@ export default function Gallery() {
 
         <Link to="/">Home</Link>
         <Link to="/projects">Projects</Link>
-        <Link to="/Feedback">Feedback</Link>
 
         <img src="/khuu.png" className="nav-image2"/>
       </div>

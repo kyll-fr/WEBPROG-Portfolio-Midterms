@@ -40,7 +40,6 @@ export default function Profile() {
         <div className="button-grid">
           <Link to="/Projects" className="project-box">Projects</Link>
           <Link to="/Gallery" className="project-box">Gallery</Link>
-          <Link to="/Feedback" className="project-box">Feedback</Link>
         </div>
 
         <div className="about-post">

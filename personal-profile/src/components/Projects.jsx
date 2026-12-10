@@ -37,7 +37,6 @@ export default function Projects({ darkMode, setDarkMode }) {
 
         <Link to="/">Home</Link>
         <Link to="/Gallery">Gallery</Link>
-        <Link to="/Feedback">Feedback</Link>
 
         <button
           className="theme-toggle"
