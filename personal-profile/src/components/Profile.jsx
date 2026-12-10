@@ -3,26 +3,17 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 
 export default function Profile({ darkMode, setDarkMode }) {
-  const [activeLink, setActiveLink] = useState("");
 
   return (
     <div className={`profile-page ${darkMode ? "dark" : "light"}`}>
       <div className="profile-container">
 
         <div className="banner">
-          <img
-            src="https://media1.tenor.com/m/VAUucyt8qMQAAAAC/jaadugar-jaadugar-sitara.gif"
-            className="banner-image"
-            alt="Banner"
-          />
+          <img src="https://media1.tenor.com/m/VAUucyt8qMQAAAAC/jaadugar-jaadugar-sitara.gif" alt="Banner"/>
         </div>
 
         <div className="avatar-container">
-          <img
-            src="/khulan.png"
-            alt="pfp"
-            className="avatar"
-          />
+          <img src="/khulan.png" className="avatar"/>
         </div>
 
         <div className="profile-info">
@@ -46,10 +37,7 @@ export default function Profile({ darkMode, setDarkMode }) {
             Projects
           </Link>
 
-          <button
-            className="project-box theme-toggle"
-            onClick={() => setDarkMode(!darkMode)}
-          >
+          <button className="project-box theme-toggle" onClick={() => setDarkMode(!darkMode)}>
             {darkMode ? "Light Mode" : "Dark Mode"}
           </button>
 
@@ -61,11 +49,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         <div className="about-post">
 
           <div className="post-header">
-            <img
-              src="/khulan.png"
-              alt="Profile"
-              className="post-avatar"
-            />
+            <img src="/khulan.png" className="post-avatar"/>
 
             <div className="post-user">
               <h3>Ferrer-Kyle</h3>
@@ -99,7 +83,8 @@ export default function Profile({ darkMode, setDarkMode }) {
             <h2>Interests & Hobbies</h2>
 
             <p>
-              I like drawing, reading, and playing video games. My favorite book is The Little Prince by Antoine de Saint-Exupery and anything that concerns history fascinates me!!
+              I like drawing, reading, and playing video games. 
+              My favorite book is The Little Prince by Antoine de Saint-Exupery and anything that concerns history fascinates me!!
             </p>
 
             <p>

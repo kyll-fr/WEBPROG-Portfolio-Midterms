@@ -56,15 +56,11 @@ export default function Gallery({ darkMode, setDarkMode }) {
       <div className="gallery-grid">
         {images.map((image) => (
           <div key={image.id} className="gallery-card">
-            <img
-              src={image.src}
-              alt=""
-              className="gallery-image"
-            />
+            <img src={image.src}className="gallery-image"/>
           </div>
         ))}
+        
       </div>
-
     </div>
   );
 }

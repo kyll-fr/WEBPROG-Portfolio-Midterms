@@ -246,8 +246,6 @@
   transform: translateY(-3px);
 }
 
-/* DARK MODE */
-
 .profile-page.dark {
   background: #1b1b1b;
 }

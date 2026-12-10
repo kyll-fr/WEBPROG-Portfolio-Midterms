@@ -29,27 +29,16 @@ export default function Projects({ darkMode, setDarkMode }) {
     <div className={`projects-page ${darkMode ? "dark" : "light"}`}>
 
       <div className="navbar">
-        <img
-          src="/deregene.png"
-          alt=""
-          className="nav-image1"
-        />
+        <img src="/deregene.png" className="nav-image1"/>
 
         <Link to="/">Home</Link>
         <Link to="/Gallery">Gallery</Link>
 
-        <button
-          className="theme-toggle"
-          onClick={() => setDarkMode(!darkMode)}
-        >
+        <button className="theme-toggle" onClick={() => setDarkMode(!darkMode)}>
           {darkMode ? "Light Mode" : "Dark Mode"}
         </button>
 
-        <img
-          src="/khuu.png"
-          alt="proj-pic2"
-          className="nav-image2"
-        />
+        <img src="/khuu.png" className="nav-image2"/>
       </div>
 
       <h1 className="projects-title">Projects</h1>
@@ -66,8 +55,8 @@ export default function Projects({ darkMode, setDarkMode }) {
             <p>{project.description}</p>
           </div>
         ))}
+        
       </div>
-
     </div>
   );
 }
