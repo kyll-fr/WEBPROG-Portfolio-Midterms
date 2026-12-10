@@ -1,3 +1,49 @@
+.theme-toggle {
+  width: 140px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  appearance: none;
+  -webkit-appearance: none;
+  border: 2px solid #C4454C;
+  border-radius: 12px;
+  color: #CB7A77;
+  font-weight: bold;
+  font-size: 1rem;
+  font-family: inherit;
+
+  cursor: pointer;
+
+  transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+  transform: translateY(-3px);
+}
+
+.projects-page.dark {
+  background: #1b1b1b;
+}
+
+.projects-page.dark .project-card {
+  background: #252525;
+  border-color: #555;
+}
+
+.projects-page.dark .projects-title {
+  color: #f2a7aa;
+}
+
+.projects-page.dark .project-card p {
+  color: #d4d4d4;
+}
+
+.projects-page.dark .navbar {
+  border-bottom: 2px solid #666;
+}
+
 .profile-page {
   min-height: 100vh;
   background: white;
@@ -85,94 +131,6 @@
   margin-top: 8px;
   color: #92A4B0;
   font-size: 1rem;
-}
-
-.website-section {
-  margin: 35px 20px;
-  padding: 20px;
-  background: white;
-  border: 1px solid #ddd;
-  border-radius: 12px;
-  text-align: center;
-}
-
-.website-section h2 {
-  color: #CB7A77;
-  font-size: 1.4rem;
-  margin-bottom: 8px;
-}
-
-.website-subtitle {
-  color: #92A4B0;
-  font-size: 0.9rem;
-  margin-bottom: 20px;
-}
-
-.website-buttons {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.website-button {
-  width: 120px;
-  padding: 12px;
-  background: white;
-  border: 2px solid #C4454C;
-  border-radius: 12px;
-  color: #CB7A77;
-  font-weight: bold;
-  cursor: pointer;
-  transition: 0.2s ease;
-}
-
-.website-button:hover {
-  background: #C4454C;
-  color: white;
-  transform: translateY(-3px);
-}
-
-.website-link {
-  margin-top: 20px;
-  padding: 12px;
-  background: #fafafa;
-  border: 1px solid #ddd;
-  border-radius: 8px;
-  color: #CB7A77;
-  overflow-wrap: anywhere;
-  font-size: 0.9rem;
-}
-
-.website-link a {
-  color: #92A4B0;
-  text-decoration: none;
-}
-
-.website-link a:hover {
-  color: #C4454C;
-  text-decoration: underline;
-}
-
-@media (max-width: 768px) {
-  .website-section {
-    margin: 30px 12px;
-    padding: 15px;
-  }
-
-  .website-buttons {
-    gap: 8px;
-  }
-
-  .website-button {
-    width: 90px;
-    padding: 10px 5px;
-    font-size: 0.85rem;
-  }
-
-  .website-link {
-    font-size: 0.8rem;
-  }
 }
 
 .about-post {
@@ -268,12 +226,14 @@
   width: 140px;
   height: 80px;
 
-  border: 2px solid #C4454C;
-  border-radius: 12px;
-
   display: flex;
   align-items: center;
   justify-content: center;
+
+  background: transparent;
+
+  border: 2px solid #C4454C;
+  border-radius: 12px;
 
   text-decoration: none;
   color: #CB7A77;
@@ -284,4 +244,62 @@
 
 .project-box:hover {
   transform: translateY(-3px);
+}
+
+/* DARK MODE */
+
+.profile-page.dark {
+  background: #1b1b1b;
+}
+
+.profile-page.dark .profile-container {
+  background: #1b1b1b;
+}
+
+.profile-page.dark .profile-name {
+  color: #f2a7aa;
+}
+
+.profile-page.dark .profile-bio {
+  color: #d4d4d4;
+}
+
+.profile-page.dark .project-box {
+  border-color: #f2a7aa;
+  color: #f2a7aa;
+}
+
+.profile-page.dark .theme-toggle {
+  border-color: #f2a7aa;
+  color: #f2a7aa;
+}
+
+.profile-page.dark .about-post {
+  background: #252525;
+  border-color: #555;
+}
+
+.profile-page.dark .post-header {
+  border-bottom: 1px solid #555;
+}
+
+.profile-page.dark .post-footer {
+  background: #2f2f2f;
+  border-top: 1px solid #555;
+}
+
+.profile-page.dark .post-content {
+  color: #d4d4d4;
+}
+
+.profile-page.dark .post-content h2 {
+  color: #f2a7aa;
+}
+
+.profile-page.dark .post-user h3 {
+  color: #f2a7aa;
+}
+
+.profile-page.dark .post-user span {
+  color: #bdbdbd;
 }

@@ -76,18 +76,19 @@
 }
 
 .theme-toggle {
-  width: 80px;
+  width: 140px;
   height: 80px;
-
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #CB7A77;
+  font-weight: bold;
+  font-size: 1rem;
+  background: transparent;
   border: 2px solid #C4454C;
   border-radius: 12px;
-
-  background: white;
-  color: #CB7A77;
-
-  font-size: 28px;
   cursor: pointer;
-
   transition: 0.2s ease;
 }
 
@@ -140,7 +141,7 @@
   color: #CB7A77;
   font-weight: bold;
 
-  background: white;
+  background: transparent !important;
   border: 2px solid #C4454C;
   border-radius: 12px;
 
