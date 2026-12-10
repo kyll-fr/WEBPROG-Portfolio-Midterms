@@ -85,28 +85,22 @@ export default function Profile({ darkMode, setDarkMode }) {
             </p>
 
             <p>
-              wassup
+              Hello!! My name is Kyle Cydney B. Ferrer, a 19 year old student who is on her 2nd year of studying BSIT in Asia Pacific College.
+              You can contact me through <b>kbferrer@student.apc.edu.ph</b>, <b>ferrer.kylecydney@gmail.com</b>, or through <a href="https://www.linkedin.com/in/kyle-cydney-b-ferrer-541435378/" target="_blank" rel="noopener noreferrer" style={{ color: '#CB7A77', textDecoration: 'underline' }}>LinkedIn</a> for inquiries regarding my projects.
             </p>
+
+            <h2>Soft Skills</h2>
+
+            <ul>
+              <li>Willingness to Learn</li>
+              <li>Adaptability</li>
+              <li>Empathy</li>
+              <li>Creativity</li>
+            </ul>
 
             <h2>Interests & Hobbies</h2>
 
-            <ul>
-              <li>Drawing</li>
-              <li>Reading</li>
-              <li>History</li>
-              <li>Playing Games</li>
-            </ul>
-
-            <h2>Notes</h2>
-
             <p>
-              If it wasn't obvious, this entire personal
-              profile is based on Khulan Khatun!!
-              She is a real historical figure that was
-              interpreted in <i>Jaadugar</i> as a young,
-              headstrong step-daughter to Toregene, first
-              regent of the Mongol Empire, who married the
-              Great Khan for the sake of her tribe.
             </p>
 
             <p>
