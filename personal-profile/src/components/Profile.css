@@ -13,9 +13,7 @@
   font-weight: bold;
   font-size: 1rem;
   font-family: inherit;
-
   cursor: pointer;
-
   transition: 0.2s ease;
 }
 
@@ -47,7 +45,6 @@
 .profile-page {
   min-height: 100vh;
   background: white;
-
   display: flex;
   justify-content: center;
 }
@@ -73,7 +70,6 @@
 .avatar-container {
   display: flex;
   justify-content: center;
-
   margin-top: -75px;
   position: relative;
   z-index: 10;
