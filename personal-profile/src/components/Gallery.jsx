@@ -43,7 +43,7 @@ export default function Gallery({ darkMode, setDarkMode }) {
         
         <Link to="/projects">Projects</Link>
         
-        <img src={`${import.meta.env.BASE_URL}khuu.jpg`} className="nav-image2" alt="" />
+        <img src={`${import.meta.env.BASE_URL}khuu.png`} className="nav-image2" alt="" />
         </div>
 
       <h1 className="gallery-title">Gallery</h1>
