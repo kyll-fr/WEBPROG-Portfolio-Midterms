@@ -5,27 +5,27 @@ export default function Gallery({ darkMode, setDarkMode }) {
   const images = [
     {
       id: 1,
-      src: "/1.png"
+      src: `${import.meta.env.BASE_URL}1.png`
     },
     {
       id: 2,
-      src: "/2.png"
+      src: `${import.meta.env.BASE_URL}2.png`
     },
     {
       id: 3,
-      src: "/3.png"
+      src: `${import.meta.env.BASE_URL}3.png`
     },
     {
       id: 4,
-      src: "/4.png"
+      src: `${import.meta.env.BASE_URL}4.jpg`
     },
     {
       id: 5,
-      src: "/5.png"
+      src: `${import.meta.env.BASE_URL}5.png`
     },
     {
       id: 6,
-      src: "/6.png"
+      src: `${import.meta.env.BASE_URL}6.png`
     }
   ];
 
@@ -33,7 +33,7 @@ export default function Gallery({ darkMode, setDarkMode }) {
     <div className={`gallery-page ${darkMode ? "dark" : "light"}`}>
 
      <div className="navbar">
-      <img src="/deregene.png" className="nav-image1" alt="" />
+      <img src={`${import.meta.env.BASE_URL}deregene.png`} className="nav-image1" alt="" />
       
       <Link to="/">Home</Link>
       
@@ -43,7 +43,7 @@ export default function Gallery({ darkMode, setDarkMode }) {
         
         <Link to="/projects">Projects</Link>
         
-        <img src="/khuu.png" className="nav-image2" alt="" />
+        <img src={`${import.meta.env.BASE_URL}khuu.jpg`} className="nav-image2" alt="" />
         </div>
 
       <h1 className="gallery-title">Gallery</h1>

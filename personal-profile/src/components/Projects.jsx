@@ -69,7 +69,7 @@ export default function Projects({ darkMode, setDarkMode }) {
     <div className={`projects-page ${darkMode ? "dark" : "light"}`}>
       
       <div className="navbar">
-        <img src="/deregene.png" className="nav-image1" />
+        <img src={`${import.meta.env.BASE_URL}deregene.jpg`} className="nav-image1" />
         
         <Link to="/">Home</Link>
         
@@ -81,7 +81,7 @@ export default function Projects({ darkMode, setDarkMode }) {
         
         <Link to="/Gallery">Gallery</Link>
         
-        <img src="/khuu.png" className="nav-image2" />
+        <img src={`${import.meta.env.BASE_URL}khuu.jpg`} className="nav-image2" />
         </div>
 
       <h1 className="projects-title">Projects</h1>

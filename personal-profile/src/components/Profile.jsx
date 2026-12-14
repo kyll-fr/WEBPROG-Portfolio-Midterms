@@ -13,7 +13,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         </div>
 
         <div className="avatar-container">
-          src={`${import.meta.env.BASE_URL}ehh.jpg`}
+          <img src={`${import.meta.env.BASE_URL}ehh.jpg`} alt="Avatar" className="avatar"/>
         </div>
 
         <div className="profile-info">
@@ -22,10 +22,7 @@ export default function Profile({ darkMode, setDarkMode }) {
           </h1>
 
           <p className="profile-bio">
-            It has been so frustrating merely sitting by and
-            being protected until now, unable to do anything
-            on account of my sex. But now, please forge me
-            into the arrow that will defend everyone.
+            WEBPROG IT252 MIDTERMS
             Please watch over me as this daughter of the
             Merged—the most skilled of archers—brings down
             the wolf.
@@ -49,7 +46,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         <div className="about-post">
 
           <div className="post-header">
-            <img src="/ehh.jpg" className="post-avatar"/>
+            <img src={`${import.meta.env.BASE_URL}ehh.jpg`} alt="Avatar" className="post-avatar"/>
 
             <div className="post-user">
               <h3>Ferrer-Kyle</h3>
