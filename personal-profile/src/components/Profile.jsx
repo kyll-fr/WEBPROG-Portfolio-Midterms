@@ -13,7 +13,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         </div>
 
         <div className="avatar-container">
-          <img src="/ehh.jpg" className="avatar"/>
+          src={`${import.meta.env.BASE_URL}ehh.jpg`}
         </div>
 
         <div className="profile-info">
