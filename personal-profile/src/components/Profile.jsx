@@ -13,7 +13,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         </div>
 
         <div className="avatar-container">
-          <img src="/khulan.png" className="avatar"/>
+          <img src="/ehh.jpg" className="avatar"/>
         </div>
 
         <div className="profile-info">
@@ -49,7 +49,7 @@ export default function Profile({ darkMode, setDarkMode }) {
         <div className="about-post">
 
           <div className="post-header">
-            <img src="/khulan.png" className="post-avatar"/>
+            <img src="/ehh.jpg" className="post-avatar"/>
 
             <div className="post-user">
               <h3>Ferrer-Kyle</h3>
