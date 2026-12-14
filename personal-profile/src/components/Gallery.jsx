@@ -17,7 +17,7 @@ export default function Gallery({ darkMode, setDarkMode }) {
     },
     {
       id: 4,
-      src: `${import.meta.env.BASE_URL}4.jpg`
+      src: `${import.meta.env.BASE_URL}4.png`
     },
     {
       id: 5,
