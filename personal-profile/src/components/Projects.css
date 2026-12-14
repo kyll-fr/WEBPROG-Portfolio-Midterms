@@ -43,22 +43,93 @@
 
 .project-card {
   aspect-ratio: 1 / 1;
-
   border: 2px solid black;
   border-radius: 12px;
-
   padding: 1rem;
-
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-
   text-align: center;
-
   background: white;
-
   transition: 0.2s ease;
+}
+
+.project-counts {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 20px;
+  color: #CB7A77;
+  font-weight: bold;
+}
+
+.project-filter {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 25px 20px;
+}
+
+.project-filter input,
+.project-filter select {
+  padding: 12px;
+  border: 1px solid;
+  border-radius: 8px;
+  background: transparent;
+  color: #CB7A77;
+  font-size: 0.95rem;
+}
+
+.project-filter input {
+  width: 250px;
+}
+
+.project-filter input:focus,
+.project-filter select:focus {
+  outline: none;
+  border-color: #C4454C;
+}
+
+.project-status {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.project-status.completed {
+  background: #E3EFE5;
+  color: #477A52;
+}
+
+.project-status.ongoing {
+  background: #F9EBD5;
+  color: #A47732;
+}
+
+.no-projects {
+  text-align: center;
+  color: #92A4B0;
+  padding: 20px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .project-filter {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-filter input,
+  .project-filter select {
+    width: 100%;
+    max-width: 300px;
+  }
 }
 
 .project-card:hover {
@@ -203,4 +274,5 @@
   margin-top: -50px;
   margin-bottom: 30px;
 }
+
 }
